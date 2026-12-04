@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Election Commission of Sri Lanka – DevOps Class Demo</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f4f6f9; color:#1d2733; }
+    .banner { background:#b3261e; color:#fff; text-align:center; padding:10px; font-weight:bold; }
+    header { background:#0e1a2b; color:#fff; padding:40px 20px; text-align:center; }
+    header h1 { margin:0 0 8px; font-size:2rem; }
+    main { max-width:900px; margin:30px auto; padding:0 20px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+    .card { background:#fff; border-radius:10px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+    .card h3 { margin-top:0; color:#1a5fd6; }
+    footer { text-align:center; padding:20px; color:#5a6676; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <div class="banner">DEMO SITE for a DevOps lecture – NOT the official Election Commission website</div>
+  <header>
+    <h1>Election Commission of Sri Lanka</h1>
+    <p>Sample page hosted on an Azure Virtual Machine with nginx</p>
+  </header>
+  <main>
+    <div class="cards">
+      <div class="card"><h3>About</h3><p>This page shows how to host a static website on an Azure VM.</p></div>
+      <div class="card"><h3>Voter information</h3><p>Sample content. For real voter registration, visit the official website.</p></div>
+      <div class="card"><h3>Elections</h3><p>Sample content. No real election data is shown here.</p></div>
+    </div>
+    <p style="margin-top:30px">Official information: <a href="https://elections.gov.lk">elections.gov.lk</a></p>
+  </main>
+  <footer>Hosted on Azure · Ubuntu + nginx · DevOps class lab</footer>
+</body>
+</html>
